@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "blazetracker",
+	"version": "${version}",
+	"name": "Lenzo QOL",
+	"description": "Lenzo QOL: Blaze-Rechner bis zum Ziel-Level, Gems-Wert von Items und Inventar, anpassbare Overlays und Server-Texturen pro Item ausschalten.",
+	"authors": ["Du"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["de.blazetracker.BlazeTrackerClient"]
+	},
+	"mixins": ["blazetracker.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

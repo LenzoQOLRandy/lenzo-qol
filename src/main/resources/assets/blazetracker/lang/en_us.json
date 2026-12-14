@@ -1,0 +1,16 @@
+{
+	"key.category.blazetracker.main": "Lenzo QOL",
+	"key.blazetracker.settings": "Open settings",
+	"key.blazetracker.edit": "Move / resize HUD",
+	"key.blazetracker.texture": "Toggle server texture for item",
+	"key.blazetracker.blocks": "Toggle block highlight",
+	"key.blazetracker.session_reset": "Reset mining session",
+	"key.blazetracker.lock": "Lock/unlock slot",
+	"key.blazetracker.waypoint": "Set/remove waypoint (chest spot)",
+	"key.blazetracker.skin": "Cycle skin of held item",
+	"key.blazetracker.session_pause": "Pause/resume mining session",
+	"key.blazetracker.waves_pause": "Pause/resume wave session",
+	"key.blazetracker.route_skip": "Route: skip next chest",
+	"key.blazetracker.highlight_add": "Add hovered item to Item-Highlight",
+	"key.blazetracker.vanilla_mobs": "Toggle vanilla mobs (hide custom models)"
+}

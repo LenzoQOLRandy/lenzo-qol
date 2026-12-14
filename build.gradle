@@ -1,0 +1,75 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base { archivesName = 'lenzo-qol' }
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") { expand "version": version }
+}
+
+tasks.withType(JavaCompile).configureEach { it.options.release = 25; it.options.encoding = 'UTF-8' }
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+// ---------------------------------------------------------------- Selbsttests (nicht im Mod-Jar)
+// ./gradlew selbsttest   – alle Tests ohne Spiel (Bücher, Waypoints, Migration, Discord, Animation)
+// ./gradlew runClientTest – Client-Test mit Screenshots in run-test/screenshots (braucht eine Grafikausgabe)
+sourceSets {
+	selftest {
+		compileClasspath += main.output + main.compileClasspath
+		runtimeClasspath += main.output + main.runtimeClasspath
+	}
+	clienttest {
+		compileClasspath += main.output + main.compileClasspath
+		runtimeClasspath += main.output + main.runtimeClasspath
+	}
+}
+
+loom {
+	mods {
+		blazetracker { sourceSet sourceSets.main }
+		"lenzoqol-clienttest" { sourceSet sourceSets.clienttest }
+	}
+	runs {
+		clientTest {
+			client()
+			name = "Client-Test"
+			source sourceSets.clienttest
+			runDir "run-test"
+			vmArg "-Dlenzoqol.clienttest=true"
+			programArgs "--width", "1920", "--height", "1080"
+		}
+	}
+}
+
+def selbsttestTask(String name, String cls, String what) {
+	tasks.register(name, JavaExec) {
+		group = 'verification'
+		description = what
+		classpath = sourceSets.selftest.runtimeClasspath
+		mainClass.set(cls)
+		jvmArgs '-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8'
+	}
+}
+selbsttestTask('selbsttestBuecher', 'de.blazetracker.books.BooksTest', 'Römische Zahlen, Platz im Slot, Trefferzahl, Buchfarbe')
+selbsttestTask('selbsttestMod', 'de.blazetracker.ModSelfTest', 'Waypoints ausblenden, Config-Migration 3.2.0 → 3.7.1, Profile, Trefferzahl mit Suche, Trank-Dauer, Gem-Ziel-Config, entfernte Module')
+selbsttestTask('selbsttestDiscord', 'de.blazetracker.discord.DiscordSelfTest', 'Booster-Erkennung, Webhook an lokalen Test-Server, Erinnerung')
+selbsttestTask('selbsttestAnimation', 'de.blazetracker.anim.AnimSelfTest', 'Buch-Animation: Auslöser, Zeitablauf, Partikel')
+selbsttestTask('selbsttestGemZiel', 'de.blazetracker.gem.GemSelfTest', 'Gem-Ziel: Zahlen, Scoreboard, stabiles Übernehmen, Meilensteine, Regen, Anzeige')
+tasks.register('selbsttest') {
+	group = 'verification'
+	description = 'Alle Selbsttests ohne Spiel'
+	dependsOn 'selbsttestBuecher', 'selbsttestMod', 'selbsttestDiscord', 'selbsttestAnimation', 'selbsttestGemZiel'
+}

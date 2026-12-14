@@ -1,0 +1,18 @@
+{
+	"legendary": {
+		"sounds": [
+			{
+				"name": "blazetracker:legendary",
+				"volume": 1.0
+			}
+		]
+	},
+	"bassdrop": {
+		"sounds": [
+			{
+				"name": "blazetracker:bassdrop",
+				"volume": 0.9
+			}
+		]
+	}
+}

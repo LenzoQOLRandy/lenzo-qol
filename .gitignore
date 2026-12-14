@@ -1,0 +1,28 @@
+# Gradle / Build
+.gradle/
+build/
+out/
+run/
+*.zip
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# System
+.DS_Store
+Thumbs.db
+run-test/
+logs/
+
+# Eigene Daten nie hochladen (3.7)
+lieferung/
+*.log
+.env
+discord.json
+config/

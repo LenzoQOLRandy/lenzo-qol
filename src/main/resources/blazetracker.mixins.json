@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "de.blazetracker.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractContainerScreenAccessor",
+    "AbstractContainerScreenMixin",
+    "ItemModelResolverMixin",
+    "MultiPlayerGameModeMixin",
+    "PlayerTabOverlayMixin",
+    "EntityRendererMixin",
+    "HudMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityInvisibleMixin",
+    "HumanoidArmorLayerMixin",
+    "LivingEntityRendererMixin",
+    "BossHealthOverlayAccessor",
+    "GuiGraphicsBookLevelMixin",
+    "EditBoxAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

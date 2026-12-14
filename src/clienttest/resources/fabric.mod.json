@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "lenzoqol-clienttest",
+  "version": "1.0.0",
+  "name": "Lenzo QOL Client-Test",
+  "description": "Nur für ./gradlew runClientTest – nicht Teil der Mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.blazetracker.LenzoClientTest"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "26.3",
+    "fabric-api": "*",
+    "blazetracker": "*"
+  },
+  "mixins": [
+    "lenzoqol-clienttest.mixins.json"
+  ]
+}

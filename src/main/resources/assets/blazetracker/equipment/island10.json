@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "blazetracker:island10"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "blazetracker:island10"
+   }
+  ]
+ }
+}

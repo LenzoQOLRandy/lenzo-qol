@@ -1,0 +1,16 @@
+{
+	"key.category.blazetracker.main": "Lenzo QOL",
+	"key.blazetracker.settings": "Einstellungen öffnen",
+	"key.blazetracker.edit": "HUD verschieben / skalieren",
+	"key.blazetracker.texture": "Server-Textur für Item aus/an",
+	"key.blazetracker.blocks": "Block-Highlight an/aus",
+	"key.blazetracker.session_reset": "Mining-Session zurücksetzen",
+	"key.blazetracker.lock": "Slot sperren/entsperren (Item-Lock)",
+	"key.blazetracker.waypoint": "Waypoint setzen/entfernen (Kisten-Spot)",
+	"key.blazetracker.skin": "Skin des Items in der Hand wechseln",
+	"key.blazetracker.session_pause": "Mining-Session pausieren/fortsetzen",
+	"key.blazetracker.waves_pause": "Wellen-Session pausieren/fortsetzen",
+	"key.blazetracker.route_skip": "Route: nächste Kiste überspringen",
+	"key.blazetracker.highlight_add": "Item unter der Maus zum Item-Highlight hinzufügen",
+	"key.blazetracker.vanilla_mobs": "Vanilla-Mobs an/aus (Custom-Modelle ausblenden)"
+}

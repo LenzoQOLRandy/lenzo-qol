@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.blazetracker.clienttest.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ConnectionCountMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,1211 @@
+[
+ {
+  "id": "bow",
+  "name": "Bogen",
+  "color": 6258377,
+  "enchants": [
+   {
+    "id": "kaefig",
+    "name": "Käfig",
+    "color": 6258377,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Löst das Enchant aus, verlängert sich der Combat des Gegners um 5 Sekunden. Ist der Gegner gerade nicht im Combat, gerät er hinein.",
+    "max": "Käfig X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     2.5,
+     3.4,
+     4.7,
+     6.2,
+     8.0,
+     10.0,
+     12.2,
+     14.6,
+     17.2,
+     20.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "strahlen",
+    "name": "Strahlen",
+    "color": 6258377,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Jeder Pfeil, der einen Spieler trifft, macht True Damage von bis zu 1,7 Herzen auf Stufe X. Löst das Enchant aus, kommen 0,2 Herzen Damage pro Stufe dazu, die sich der Schütze als Heilung zurückholt, soweit sein Heilvorrat reicht.",
+    "max": "Strahlen X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     2.3,
+     3.0,
+     3.9,
+     5.0,
+     6.3,
+     7.8,
+     9.4,
+     11.1,
+     13.0,
+     15.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "explosion",
+    "name": "Explosion",
+    "color": 6258377,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Lässt am getroffenen Spieler eine Explosion ohne Blockschaden hochgehen, die 1,5 Herzen auf Stufe I bis 6 Herzen auf Stufe X Damage macht.",
+    "max": "Explosion X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     2.5,
+     3.4,
+     4.7,
+     6.2,
+     8.0,
+     10.0,
+     12.2,
+     14.6,
+     17.2,
+     20.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "tod",
+    "name": "Verderben",
+    "color": 6258377,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Ein Pfeiltreffer kann den Gegner für 3 Sekunden mit Wither I belegen.",
+    "max": "Verderben X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     2.5,
+     3.4,
+     4.7,
+     6.2,
+     8.0,
+     10.0,
+     12.2,
+     14.6,
+     17.2,
+     20.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "signalleuchte",
+    "name": "Signalleuchte",
+    "color": 6258377,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Markiert den getroffenen Spieler für 2 Sekunden pro Stufe. Solange die Markierung hält, sehen der Schütze und seine Klasse den Gegner rot leuchtend und auf der Locator Bar. Ein neuer Treffer startet die Markierung neu.",
+    "max": "Signalleuchte X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "blackout",
+    "name": "Blackout",
+    "color": 6258377,
+    "rarity": "Gewöhnlich",
+    "rarityColor": 16777215,
+    "desc": "Ein Pfeil, der einen Spieler trifft, kann ihn für 3 Sekunden mit Blindness belegen.",
+    "max": "Blackout X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     5.7,
+     7.0,
+     8.7,
+     10.9,
+     13.3,
+     16.1,
+     19.2,
+     22.6,
+     26.2,
+     30.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "frost",
+    "name": "Frost",
+    "color": 6258377,
+    "rarity": "Gewöhnlich",
+    "rarityColor": 16777215,
+    "desc": "Verlangsamt einen getroffenen Spieler für 3 Sekunden mit Slowness I.",
+    "max": "Frost X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     5.8,
+     7.3,
+     9.4,
+     12.0,
+     15.0,
+     18.4,
+     22.0,
+     26.1,
+     30.4,
+     35.0
+    ],
+    "always": false,
+    "usesSocket": true
+   }
+  ]
+ },
+ {
+  "id": "fishing",
+  "name": "Angeln",
+  "color": 15124554,
+  "enchants": [
+   {
+    "id": "doppelfang",
+    "name": "Doppelfang",
+    "color": 15124554,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Löst das Enchant bei einem Fang im Kreis aus, gibt es die doppelte Menge Items.",
+    "max": "Doppelfang X",
+    "places": [
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     3.2,
+     8.9,
+     16.4,
+     25.3,
+     35.4,
+     46.5,
+     58.6,
+     71.6,
+     85.4,
+     100.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "lockkoeder",
+    "name": "Lockköder",
+    "color": 15124554,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Erscheinen neue Kreise, kommt die Chance der Stufe auf die Chance für einen weiteren Kreis obendrauf.",
+    "max": "Lockköder X",
+    "places": [
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.6,
+     4.5,
+     8.2,
+     12.6,
+     17.7,
+     23.2,
+     29.3,
+     35.8,
+     42.7,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "weitwurf",
+    "name": "Weitwurf",
+    "color": 15124554,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Vergrößert den Radius um die Kreise, in dem der Köder als Treffer zählt, von 1,7 Blöcken auf bis zu 2,5 Blöcke auf Stufe X.",
+    "max": "Weitwurf X",
+    "places": [
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "angel_erfahrung",
+    "name": "Erfahrung",
+    "color": 15124554,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Zusätzliche Fishing-EXP",
+    "max": "Erfahrung X",
+    "places": [
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     3.2,
+     8.9,
+     16.4,
+     25.3,
+     35.4,
+     46.5,
+     58.6,
+     71.6,
+     85.4,
+     100.0
+    ],
+    "always": false,
+    "usesSocket": true
+   }
+  ]
+ },
+ {
+  "id": "island_armor",
+  "name": "Insel-Rüstung",
+  "color": 7327960,
+  "enchants": [
+   {
+    "id": "island_recovery",
+    "name": "Heilkraut",
+    "color": 7327960,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Ein Hit gegen den Träger kann ihn um 0,5 Herzen plus 0,25 Herzen pro Stufe heilen, auf Stufe X also um 3 Herzen.",
+    "max": "Heilkraut X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.5,
+     1.6,
+     3.0,
+     4.7,
+     6.7,
+     8.9,
+     11.4,
+     14.0,
+     16.9,
+     20.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "island_coop_bond",
+    "name": "Kriegsbund",
+    "color": 7327960,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Bis zu 3 Mitglieder der eigenen Klasse in bis zu 8 Blöcken Nähe senken den Damage von Mobs um je 1,5 % pro Stufe. In einem Bosskampf zählen nur Mitglieder, die mitkämpfen.",
+    "max": "Kriegsbund X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "island_vitality",
+    "name": "Löwenherz",
+    "color": 7327960,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Gibt dem Träger ein halbes Herz mehr Health pro Stufe und Armor-Teil. Löwenherz wirkt auf allen Servern und stapelt sich mit Tank.",
+    "max": "Löwenherz X",
+    "places": [
+     "Islands",
+     "Angelminen",
+     "Plots",
+     "Minen",
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "island_soulshield",
+    "name": "Seelenschild",
+    "color": 7327960,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Jedes Auslösen gibt dem Träger ein halbes Herz Absorption. Der Schild wächst bis auf 2,5 Herzen und verfällt 10 Sekunden nach dem letzten Auslösen.",
+    "max": "Seelenschild X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.5,
+     1.6,
+     3.0,
+     4.7,
+     6.7,
+     8.9,
+     11.4,
+     14.0,
+     16.9,
+     20.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "island_defense",
+    "name": "Bollwerk",
+    "color": 7327960,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Senkt den Damage von Mobs um 3 % pro Stufe und Armor-Teil. Die Teile rechnen nacheinander, sodass ein volles Set auf Stufe X den Damage um 76 % drückt.",
+    "max": "Bollwerk X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "island_kamikaze_defuse",
+    "name": "Erdwall",
+    "color": 7327960,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Senkt Explosions-Damage um 8 % pro Stufe und Armor-Teil. Gegen explodierende Mobs greift es zusammen mit Bollwerk.",
+    "max": "Erdwall X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "island_agility",
+    "name": "Sturkopf",
+    "color": 7327960,
+    "rarity": "Gewöhnlich",
+    "rarityColor": 16777215,
+    "desc": "Befreit den Träger nach einem Hit von Slowness, Blindness und Wither.",
+    "max": "Sturkopf X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   }
+  ]
+ },
+ {
+  "id": "island_sword",
+  "name": "Insel-Schwert",
+  "color": 3843750,
+  "enchants": [
+   {
+    "id": "island_boss_hunter",
+    "name": "Großwildjäger",
+    "color": 3843750,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Erhöht den Damage gegen Elite und Boss um 5 % pro Stufe. Das gilt für die Bosse der Angelminen ebenso.",
+    "max": "Großwildjäger X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "island_swarm_slayer",
+    "name": "Sensenschwung",
+    "color": 3843750,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Jeder Hit auf einen Mob trifft alle anderen Mobs im Umkreis von 3 Blöcken mit 5 % des Damage pro Stufe.",
+    "max": "Sensenschwung X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "wilderei",
+    "name": "Wilderei",
+    "color": 3843750,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Mobs, die auf den Plots sterben, droppen 10 % mehr XP pro Stufe.",
+    "max": "Wilderei X",
+    "places": [
+     "Plots"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "island_luck",
+    "name": "Glückspilz",
+    "color": 3843750,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Steigert auf den Inseln die Chance auf jeden Spezialdrop der Mobs um 3 % pro Stufe. Im selben Maß steigt die Chance, dass ein Item aus der Inselkiste doppelt herauskommt.",
+    "max": "Glückspilz X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "island_power",
+    "name": "Jagdfieber",
+    "color": 3843750,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Erhöht den Damage gegen Mobs um 3 % pro Stufe. Ab der vierten Angelmine mildert Jagdfieber die Strafe für fehlende PvE-Armor.",
+    "max": "Jagdfieber X",
+    "places": [
+     "Islands",
+     "Angelminen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   }
+  ]
+ },
+ {
+  "id": "mining",
+  "name": "Mining",
+  "color": 15245882,
+  "enchants": [
+   {
+    "id": "duplizierung",
+    "name": "Duplizierung",
+    "color": 15245882,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Ein abgebauter Block kann zwei Items statt einem droppen.",
+    "max": "Duplizierung X",
+    "places": [
+     "Minen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     3.2,
+     8.9,
+     16.4,
+     25.3,
+     35.4,
+     46.5,
+     58.6,
+     71.6,
+     85.4,
+     100.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "laser",
+    "name": "Laser",
+    "color": 15245882,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Ein Rechtsklick mit der Spitzhacke schaltet den Laser an und aus. Läuft er, schießt er von selbst Schneebälle, die je einen Block abbauen: 2 pro Sekunde auf Stufe I bis 8 pro Sekunde auf Stufe X. Laser-Blöcke bringen Drops, Mining-XP und Quest-Fortschritt. Sobald die Spitzhacke die Hand verlässt, geht der Laser aus.",
+    "max": "Laser X",
+    "places": [
+     "Minen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "ausgrabung",
+    "name": "Ausgrabung",
+    "color": 15245882,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Erhöht die Chance auf eine Treasure Chest beim Abbauen. Die Chance der Stufe wirkt als Aufschlag: Mit 50 % findet ein Spieler anderthalbmal so viele Treasure Chests. Sie erscheinen in der höchsten freigeschalteten Mine.",
+    "max": "Ausgrabung X",
+    "places": [
+     "Minen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.6,
+     4.5,
+     8.2,
+     12.6,
+     17.7,
+     23.2,
+     29.3,
+     35.8,
+     42.7,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "pickaxe_erfahrung",
+    "name": "Erfahrung",
+    "color": 15245882,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Jeder abgebaute Block kann mit der Auslösechance der Stufe Bonus-XP für Mining geben: 1 auf Stufe I bis 4 auf Stufe X.",
+    "max": "Erfahrung X",
+    "places": [
+     "Minen"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   }
+  ]
+ },
+ {
+  "id": "pvp_armor",
+  "name": "PvP-Rüstung",
+  "color": 6736998,
+  "enchants": [
+   {
+    "id": "erleuchtung",
+    "name": "Erleuchtung",
+    "color": 6736998,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Ein Hit gegen den Träger kann ihn um 0,75 Herzen heilen, soweit sein Heilvorrat reicht. Ab Stufe IV schützt jedes Armor-Teil mit Erleuchtung vor dem True Damage von Todesbringer und Strahlen. Ein volles Set auf Stufe X fängt so knapp ein halbes Herz pro Hit ab.",
+    "max": "Erleuchtung X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.3,
+     1.0,
+     1.9,
+     3.0,
+     4.3,
+     5.8,
+     7.4,
+     9.1,
+     11.0,
+     13.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "tank",
+    "name": "Tank",
+    "color": 6736998,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Jede Stufe gibt pro Armor-Teil ein halbes Herz mehr Health, ein volles Set auf Stufe X also 20 Herzen. Tank wirkt auf allen Servern und stapelt sich mit Löwenherz.",
+    "max": "Tank X",
+    "places": [
+     "Warzone",
+     "Arena",
+     "Angelminen",
+     "Islands",
+     "Plots",
+     "Minen"
+    ],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": true
+   },
+   {
+    "id": "reflexion",
+    "name": "Reflexion",
+    "color": 6736998,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Löst das Enchant aus, verliert der Angreifer 0,2 Herzen, auf jeder Stufe gleich viel.",
+    "max": "Reflexion X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.9,
+     2.7,
+     5.2,
+     8.2,
+     11.7,
+     15.6,
+     19.9,
+     24.6,
+     29.6,
+     35.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "widerstand",
+    "name": "Widerstand",
+    "color": 6736998,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Gibt dem Träger nach einem Hit kurz Resistance I, die den nächsten Hit abschwächt.",
+    "max": "Widerstand X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.8,
+     2.3,
+     4.4,
+     7.0,
+     10.0,
+     13.4,
+     17.0,
+     21.1,
+     25.4,
+     30.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "magieschild",
+    "name": "Magieschild",
+    "color": 6736998,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Gibt dem Träger nach einem Hit für 2 Sekunden bis zu 2 Herzen Absorption. Der Schild zehrt vom Heilvorrat.",
+    "max": "Magieschild X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.1,
+     0.4,
+     0.7,
+     1.2,
+     1.7,
+     2.2,
+     2.8,
+     3.5,
+     4.2,
+     5.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "ueberladung",
+    "name": "Überladung",
+    "color": 6736998,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Gibt dem Träger nach einem Hit 3 Sekunden Regeneration II, die heilt, soweit der Heilvorrat reicht.",
+    "max": "Überladung X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.4,
+     1.2,
+     2.2,
+     3.5,
+     5.0,
+     6.7,
+     8.5,
+     10.5,
+     12.7,
+     15.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "obsidianschild",
+    "name": "Obsidian-Schild",
+    "color": 6736998,
+    "rarity": "Gewöhnlich",
+    "rarityColor": 16777215,
+    "desc": "Ein Hit gegen den Träger kann ihm 3 Sekunden Fire Resistance geben.",
+    "max": "Obsidian-Schild X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "vereisung",
+    "name": "Vereisung",
+    "color": 6736998,
+    "rarity": "Gewöhnlich",
+    "rarityColor": 16777215,
+    "desc": "Wer den Träger im Nahkampf trifft, kann für 2 Sekunden Slowness I abbekommen. Jedes Armor-Teil mit diesem Enchant würfelt für sich.",
+    "max": "Vereisung X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.8,
+     2.3,
+     4.4,
+     7.0,
+     10.0,
+     13.4,
+     17.0,
+     21.1,
+     25.4,
+     30.0
+    ],
+    "always": false,
+    "usesSocket": true
+   }
+  ]
+ },
+ {
+  "id": "pvp_sword",
+  "name": "PvP-Schwert",
+  "color": 15230052,
+  "enchants": [
+   {
+    "id": "schatzmeister",
+    "name": "Schatzmeister",
+    "color": 15230052,
+    "rarity": "Legendär",
+    "rarityColor": 16755200,
+    "desc": "Ein Kill in der Warzone packt alle Drops des Opfers in eine Schatzmeisterkiste mit 54 Slots, die der Killer als Item bekommt.",
+    "max": "Schatzmeister I",
+    "places": [
+     "Warzone"
+    ],
+    "maxLevel": 1,
+    "chances": null,
+    "always": true,
+    "usesSocket": false
+   },
+   {
+    "id": "vampir",
+    "name": "Lebensraub",
+    "color": 15230052,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Löst das Enchant aus, verliert der Gegner 0,125 Herzen pro Stufe. Um denselben Wert heilt sich der Angreifer, soweit sein Heilvorrat reicht.",
+    "max": "Lebensraub X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.6,
+     4.7,
+     8.9,
+     14.0,
+     20.0,
+     26.7,
+     34.1,
+     42.1,
+     50.8,
+     60.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "todesbringer",
+    "name": "Todesbringer",
+    "color": 15230052,
+    "rarity": "Episch",
+    "rarityColor": 11141290,
+    "desc": "Jeder Hit auf einen Spieler macht True Damage, der Armor und Absorption ignoriert und mit der Stufe bis auf 0,85 Herzen steigt. Löst das Enchant aus, verdoppelt sich dieser Wert für den Hit. Erleuchtung auf der Armor des Gegners fängt einen Teil davon ab.",
+    "max": "Todesbringer X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     0.7,
+     2.0,
+     3.7,
+     5.9,
+     8.3,
+     11.1,
+     14.2,
+     17.6,
+     21.2,
+     25.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "fluch",
+    "name": "Totenschleier",
+    "color": 15230052,
+    "rarity": "Selten",
+    "rarityColor": 5636095,
+    "desc": "Belegt den getroffenen Spieler für 3 Sekunden mit Wither I, der ihm währenddessen laufend Health abzieht.",
+    "max": "Totenschleier X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "energieentzug",
+    "name": "Energieentzug",
+    "color": 15230052,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Schwächt den getroffenen Spieler für 3 Sekunden mit Weakness I, sodass seine Hits in dieser Zeit weniger Damage machen.",
+    "max": "Energieentzug X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "heiligtum_",
+    "name": "Heiligtum",
+    "color": 15230052,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Löst das Enchant bei einem Hit aus, verliert der Angreifer selbst Blindness, Poison, Weakness, Slowness, Mining Fatigue, Nausea, Hunger und Wither.",
+    "max": "Heiligtum X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "schatten",
+    "name": "Schatten",
+    "color": 15230052,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Ein Hit auf einen Spieler kann ihn für 2 Sekunden mit Blindness belegen.",
+    "max": "Schatten X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "toxic",
+    "name": "Toxic",
+    "color": 15230052,
+    "rarity": "Ungewöhnlich",
+    "rarityColor": 5635925,
+    "desc": "Vergiftet den getroffenen Spieler für 3 Sekunden mit Poison I.",
+    "max": "Toxic X",
+    "places": [
+     "Warzone",
+     "Arena"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": true
+   },
+   {
+    "id": "kopfgeld",
+    "name": "Kopfgeld",
+    "color": 15230052,
+    "rarity": "Gewöhnlich",
+    "rarityColor": 16777215,
+    "desc": "Wer mit diesem Schwert in der Warzone einen Spieler tötet, bekommt mit der Chance der Stufe einen Kopfgeldschädel mit Name und Skin des Opfers.",
+    "max": "Kopfgeld X",
+    "places": [
+     "Warzone"
+    ],
+    "maxLevel": 10,
+    "chances": [
+     2.6,
+     7.8,
+     14.8,
+     23.4,
+     33.3,
+     44.5,
+     56.8,
+     70.2,
+     84.6,
+     100.0
+    ],
+    "always": false,
+    "usesSocket": true
+   }
+  ]
+ },
+ {
+  "id": "special",
+  "name": "Special",
+  "color": 16777215,
+  "enchants": [
+   {
+    "id": "erhalt",
+    "name": "Erhalt",
+    "color": 11115488,
+    "rarity": "Mystisch",
+    "rarityColor": 57599,
+    "desc": "Stirbt der Spieler in der Warzone, bleibt das Item mit der Chance der Stufe in seinem Inventar. Das gilt für jedes Item im Inventar. Das Enchant verschwindet beim Tod in jedem Fall.",
+    "max": "Erhalt X",
+    "places": [],
+    "maxLevel": 10,
+    "chances": [
+     2.1,
+     6.2,
+     11.9,
+     18.7,
+     26.7,
+     35.6,
+     45.5,
+     56.2,
+     67.7,
+     80.0
+    ],
+    "always": false,
+    "usesSocket": false
+   },
+   {
+    "id": "rune",
+    "name": "Rune",
+    "color": 11115488,
+    "rarity": "Mystisch",
+    "rarityColor": 57599,
+    "desc": "Löst das Enchant aus, verliert das Item keine Haltbarkeit. Rune wirkt auf allen Servern und für jedes Item mit dessen eigener Stufe.",
+    "max": "Rune X",
+    "places": [],
+    "maxLevel": 10,
+    "chances": [
+     1.3,
+     3.9,
+     7.4,
+     11.7,
+     16.7,
+     22.3,
+     28.4,
+     35.1,
+     42.3,
+     50.0
+    ],
+    "always": false,
+    "usesSocket": false
+   },
+   {
+    "id": "siegel",
+    "name": "Siegel",
+    "color": 11115488,
+    "rarity": "Legendär",
+    "rarityColor": 16755200,
+    "desc": "Bestimmt die höchste Enchant-Stufe, die das Item tragen darf. Mit einem Siegel auf Stufe V sind Enchants bis Stufe V möglich, während der Amboss alles darüber ablehnt. Höhere Siegel entstehen in der Spezialwerkbank.",
+    "max": "Siegel X",
+    "places": [],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": false
+   },
+   {
+    "id": "sockel",
+    "name": "Sockel",
+    "color": 11115488,
+    "rarity": "Legendär",
+    "rarityColor": 16755200,
+    "desc": "Bestimmt, wie viele Enchants auf das Item passen, denn jede Stufe ist ein Platz. Ob ein Enchant einen Platz belegt, steht auf seiner Karte. Höhere Sockel entstehen in der Spezialwerkbank.",
+    "max": "Sockel X",
+    "places": [],
+    "maxLevel": 10,
+    "chances": null,
+    "always": true,
+    "usesSocket": false
+   }
+  ]
+ }
+]
